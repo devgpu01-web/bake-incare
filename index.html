@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' https://*.supabase.co https://api.qrserver.com https://images.unsplash.com data:; media-src 'self' https://*.supabase.co data:; connect-src 'self' https://*.supabase.co; base-uri 'self'; form-action 'none';" />  <meta name="referrer" content="no-referrer" />
+  <title>Bake Incare — Artisanal Home Bakery, Ahmedabad</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-lockup">
+        <span class="brand-crest" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3c.9 1.2 1.4 2.1 1.4 2.9a1.4 1.4 0 1 1-2.8 0C10.6 5.1 11.1 4.2 12 3z"></path>
+            <path d="M7 10h10a2 2 0 0 1 2 2v2H5v-2a2 2 0 0 1 2-2z"></path>
+            <path d="M4 14h16v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-4z"></path>
+            <line x1="2.5" y1="20.5" x2="21.5" y2="20.5"></line>
+          </svg>
+        </span>
+        <div class="brand-text">
+          <h1 id="brand-name">Bake Incare</h1>
+          <span id="brand-location" class="location-pill">Ahmedabad • Certified Home Baker</span>
+        </div>
+      </a>
+
+      <nav class="header-nav" aria-label="Primary">
+        <a href="#menu" class="nav-link">Menu</a>
+        <a id="header-wa-link" href="#" target="_blank" rel="noopener noreferrer" class="nav-link">Custom Order</a>
+        <a href="links.html" class="nav-pill">Links ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+   <!-- Editorial Broadsheet Hero -->
+    <section class="hero-editorial">
+      <div class="hero-edition-bar">
+        <span>EDITION — <strong id="hero-today-date">TODAY</strong></span>
+        <span class="edition-sep" aria-hidden="true"></span>
+        <span>SMALL-BATCH HOME PATISSERIE • AHMEDABAD</span>
+      </div>
+
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <h2 class="hero-title">
+            <span class="line-mask"><span class="line-inner d1">Handcrafted <em>cakes</em></span></span>
+            <span class="line-mask"><span class="line-inner d2"><em>&amp; chocolates</em>, baked</span></span>
+            <span class="line-mask"><span class="line-inner d3">fresh at home.</span></span>
+          </h2>
+
+          <p id="brand-tagline" class="hero-lead fade-in-up"></p>
+
+          <div class="hero-actions fade-in-up">
+            <a href="#menu" class="btn-ganache">Explore the Menu ↓</a>
+            <a id="hero-wa-link" href="#" target="_blank" rel="noopener noreferrer" class="btn-outline">Custom Cake Inquiry</a>
+          </div>
+
+          <dl class="hero-ledger fade-in-up">
+            <div>
+              <dt>Home Baker</dt>
+              <dd>Bushra Patel (Certified)</dd>
+            </div>
+            <div>
+              <dt>Milestone</dt>
+              <dd id="hero-orders-badge">500+ Orders Completed</dd>
+            </div>
+            <div>
+              <dt>Delivery</dt>
+              <dd id="hero-delivery-badge">All Over Ahmedabad</dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Clean Architectural Showcase Stage -->
+        <div class="hero-feature-wrap">
+          <div class="plate-topbar">
+            <span>NO. 01 — DAILY FEATURE</span>
+            <span class="plate-topbar-status">FRESHLY BAKED</span>
+          </div>
+          <figure id="hero-feature" class="feature-plate"></figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="menu-section">
+      <div class="menu-header">
+        <div>
+          <span class="section-kicker">The Collection</span>
+          <h3 class="section-heading">Signature <em>Bakes &amp; Confections</em></h3>
+        </div>
+        <div class="search-field">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="search" id="search-input" placeholder="Search cakes, brownies, bento..." autocomplete="off" maxlength="60" />
+        </div>
+      </div>
+
+      <div class="filter-bar">
+        <div id="category-tabs" class="category-tabs" role="tablist"></div>
+        <span id="item-count" class="item-count tabular"></span>
+      </div>
+
+      <div id="product-grid" class="product-grid" aria-live="polite"></div>
+    </section>
+    <!-- Editorial Client Reviews -->
+    <section id="reviews" class="reviews-section">
+      <div class="reviews-header">
+        <div>
+          <span class="section-kicker">500+ Orders Completed Alhamdulillah</span>
+          <h3 class="section-heading">Notes from <em>Ahmedabad Tables</em></h3>
+        </div>
+        <div class="reviews-summary">
+          <div class="star-row" aria-label="5 out of 5 stars">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <span>4.9 / 5 Verified WhatsApp &amp; IG Reviews</span>
+        </div>
+      </div>
+
+      <div class="reviews-ledger">
+        <article class="review-col">
+          <p class="review-quote">“Ordered the Belgian Truffle for my sister’s engagement in Prahladnagar. Not overly sweet like bakery cakes—pure dark chocolate and arrived right on time.”</p>
+          <footer class="review-meta">
+            <strong>Ayesha M.</strong>
+            <span>Prahladnagar • Belgian Truffle Cake</span>
+          </footer>
+        </article>
+
+        <article class="review-col">
+          <p class="review-quote">“The sage heart bento cake looked straight out of Pinterest. Bushra matched the exact shade I sent on WhatsApp and the sponge stayed super soft.”</p>
+          <footer class="review-meta">
+            <strong>Riya Shah</strong>
+            <span>Satellite • Pastel Bento Cake</span>
+          </footer>
+        </article>
+
+        <article class="review-col">
+          <p class="review-quote">“We’ve ordered brownies and cheesecake jars three times now. Consistent quality every single time—easily our go-to home baker in Ahmedabad.”</p>
+          <footer class="review-meta">
+            <strong>Zainab &amp; Danish</strong>
+            <span>Navrangpura • Brownie Box &amp; Jars</span>
+          </footer>
+        </article>
+      </div>
+    </section>
+
+    <section id="delivery-info" class="concierge-atelier">
+      <div class="concierge-inner">
+        <div class="concierge-text">
+          <span class="concierge-kicker">Bespoke Studio • Bushra Patel</span>
+          <h3>Planning a custom cake for a birthday, nikah, or celebration?</h3>
+          <p>Share your theme, weight, and flavor notes directly on WhatsApp. Freshly handcrafted and delivered across Ahmedabad.</p>
+        </div>
+        <a id="footer-wa-btn" href="#" target="_blank" rel="noopener noreferrer" class="btn-cream">
+          Message Bushra →
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <aside id="cart-bar" class="cart-bar hidden" aria-label="Order bag summary">
+    <div class="cart-bar-left">
+      <span id="cart-count" class="cart-count">0 items</span>
+      <strong id="cart-total" class="cart-total tabular">₹0</strong>
+    </div>
+    <button id="open-checkout-btn" type="button" class="btn-dock">Review &amp; Pay →</button>
+  </aside>
+
+  <div id="quickview-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="qv-title">
+    <div class="modal-sheet quickview-sheet">
+      <button id="close-qv-btn" type="button" class="close-btn qv-close" aria-label="Close details">✕</button>
+      <div id="qv-img-wrap" class="qv-img-wrap"></div>
+      <div class="qv-body">
+        <span id="qv-cat" class="card-cat"></span>
+        <h2 id="qv-title" class="qv-title"></h2>
+        <p id="qv-desc" class="qv-desc"></p>
+        <div class="qv-footer">
+          <div>
+            <span class="qv-label">Price</span>
+            <strong id="qv-price" class="qv-price tabular"></strong>
+          </div>
+          <div id="qv-action"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="checkout-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-sheet">
+      <div class="modal-header">
+        <div>
+          <h2 id="modal-title">Order Summary</h2>
+          <p class="modal-sub">Ref: <strong id="order-ref" class="mono"></strong> • Delivery All Over Ahmedabad</p>
+        </div>
+        <button id="close-modal-btn" type="button" class="close-btn" aria-label="Close">✕</button>
+      </div>
+
+      <div id="modal-items" class="modal-items"></div>
+
+      <div class="modal-total-row">
+        <span>Total Payable</span>
+        <strong id="modal-total" class="tabular">₹0</strong>
+      </div>
+
+      <div class="form-group">
+        <label for="customer-name">Full Name</label>
+        <input type="text" id="customer-name" placeholder="Your full name" maxlength="80" autocomplete="name" />
+      </div>
+
+      <div class="form-group">
+        <label for="customer-address">Ahmedabad Area &amp; Address</label>
+        <input type="text" id="customer-address" placeholder="e.g. Bopal / Satellite / Navrangpura, Ahmedabad" maxlength="160" autocomplete="street-address" />
+      </div>
+
+      <div class="form-row-2">
+        <div class="form-group">
+          <label for="delivery-date">Preferred Date</label>
+          <input type="date" id="delivery-date" />
+        </div>
+        <div class="form-group">
+          <label for="order-notes">Cake Note (Optional)</label>
+          <input type="text" id="order-notes" placeholder="e.g. Eggless, Happy Birthday" maxlength="140" />
+        </div>
+      </div>
+
+      <div class="upi-box">
+        <div class="upi-top">
+          <strong id="upi-amount-label">Pay via UPI</strong>
+          <button id="copy-upi-btn" type="button" class="copy-btn">
+            <span id="upi-id-text" class="mono"></span> · Copy
+          </button>
+        </div>
+        <div class="upi-body">
+          <img id="upi-qr" src="" alt="UPI QR Code" class="upi-qr" width="96" height="96" />
+          <div>
+            <p class="upi-note">Scan QR or tap below to pay via GPay, PhonePe, or Paytm, then send your order on WhatsApp.</p>
+            <a id="upi-link" href="#" class="btn-small">Open UPI App</a>
+          </div>
+        </div>
+      </div>
+
+      <button id="send-wa-btn" type="button" class="btn-whatsapp">Send Order on WhatsApp</button>
+      <p class="privacy-line">Private checkout: your details go directly to WhatsApp and are never stored on a server.</p>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
